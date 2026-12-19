@@ -142,25 +142,11 @@ section{padding:30px 0 4px}
 .contact-item b{display:block;color:var(--purple);font-size:14px}
 .contact-item span,.contact-item a{color:var(--muted);font-size:14.5px;font-weight:600;text-decoration:none;word-break:break-word}
 .contact-item a:hover{color:var(--violet)}
-.note{font-size:12.5px;color:#9a6a1f;background:#fff7e6;border:1px solid #f3ddae;border-radius:12px;padding:10px 13px;margin-top:14px;line-height:1.55;font-weight:600}
 .form label{display:block;font-weight:800;font-size:13.5px;margin:13px 0 6px;color:var(--purple)}
 .form label:first-child{margin-top:0}
 .form input,.form textarea,.form select{width:100%;border:1.5px solid var(--line);border-radius:13px;padding:11px 14px;background:#fdfbff;color:var(--ink);font-weight:600;outline:none}
 .form input:focus,.form textarea:focus{border-color:var(--violet);box-shadow:0 0 0 4px var(--violet-soft)}
 .form textarea{min-height:82px;resize:vertical}
-.owner-tools{margin-top:34px;background:#fff;border:1.5px dashed #cbb3f5;border-radius:20px;padding:6px 20px}
-.owner-tools summary{font-weight:800;color:var(--purple);cursor:pointer;display:flex;align-items:center;padding:12px 0}
-.owner-grid{display:grid;grid-template-columns:1fr 1fr;gap:18px;padding-bottom:18px}
-.flow{list-style:none;margin:0;padding:0;display:grid;gap:9px;align-content:start}
-.flow li{background:var(--bg);border:1px solid var(--line);border-radius:14px;padding:12px 14px;line-height:1.55;font-size:14px;font-weight:500;color:var(--body)}
-.flow b{color:var(--orange-dark)}
-.calc h4{margin:0 0 4px;font-size:18px;color:var(--purple);font-weight:800}
-.calc p{color:var(--muted);font-size:13.5px;margin:0;line-height:1.55;font-weight:500}
-.calc-out{margin-top:16px;background:var(--violet-soft);border-radius:15px;padding:15px;display:grid;gap:8px}
-.calc-out div{display:flex;justify-content:space-between;gap:12px;font-size:14.5px;font-weight:600}
-.calc-out b{color:var(--purple)}
-.calc-out .big{font-size:17px;font-weight:800;color:var(--orange-dark);border-top:1.5px dashed #cbb3f5;padding-top:10px}
-.warn{margin:0 0 18px;background:var(--orange-soft);color:#7c2d12;border-radius:14px;padding:13px 15px;line-height:1.6;font-size:14px;font-weight:500}
 footer{margin-top:44px;background:var(--purple-dark);color:#cdbcf2;padding:38px 0 30px;font-size:14px;line-height:1.7;font-weight:500}
 .foot-grid{display:grid;grid-template-columns:1.5fr 1fr 1fr 1.2fr;gap:26px}
 footer h5{color:#fff;font-size:15px;margin:0 0 12px;font-weight:800}
@@ -242,7 +228,7 @@ footer a:hover{color:#fff}
   .hero-imgs figure:nth-child(2){transform:none}
   .grid,.grid.deals{grid-template-columns:repeat(2,1fr);gap:10px}
   .tiles{grid-template-columns:repeat(3,1fr)}
-  .cards3,.split,.contact-grid,.owner-grid{grid-template-columns:1fr}
+  .cards3,.split,.contact-grid{grid-template-columns:1fr}
   .modal-grid{grid-template-columns:1fr}
   .modal-grid .mimg img{min-height:0;height:270px}
   .deals-band{padding:16px 12px}
@@ -319,7 +305,7 @@ footer a:hover{color:#fff}
 
   <section id="products">
     <div class="sec-head">
-      <div><h3>All <span class="v">products</span></h3><p>100 demo products with demo prices, ratings and sold counts in PKR — replace them with your real catalogue before launch.</p></div>
+      <div><h3>All <span class="v">products</span></h3><p>100 products for your home, kitchen, mobile and family — prices in PKR, pay cash on delivery.</p></div>
     </div>
     <div class="toolbar">
       <div class="chips" id="chips"></div>
@@ -417,11 +403,10 @@ footer a:hover{color:#fff}
     <div class="sec-head"><div><h3>Contact <span class="o">us</span></h3><p>Questions about a product or your order? We reply fast.</p></div></div>
     <div class="contact-grid">
       <div class="panel">
-        <div class="contact-item"><span class="ic">💬</span><span><b>WhatsApp</b><a id="waContact" href="#" target="_blank" rel="noopener">0300-0000000</a></span></div>
-        <div class="contact-item"><span class="ic">📞</span><span><b>Phone</b><a href="tel:+923000000000">0300-0000000</a></span></div>
+        <div class="contact-item"><span class="ic">💬</span><span><b>WhatsApp</b><a id="waContact" href="https://wa.me/923378731813" target="_blank" rel="noopener">0337-8731813</a></span></div>
+        <div class="contact-item"><span class="ic">📞</span><span><b>Phone</b><a href="tel:+923378731813">0337-8731813</a></span></div>
         <div class="contact-item"><span class="ic">✉️</span><span><b>Email</b><a href="mailto:hello@umerkotbazar.pk">hello@umerkotbazar.pk</a></span></div>
         <div class="contact-item"><span class="ic">🌐</span><span><b>Online store</b><span>We are a 100% online store — order from home, with delivery across Umerkot and Pakistan.</span></span></div>
-        <div class="note">Demo contact details — replace the phone, WhatsApp and email with your real ones before launch.</div>
       </div>
       <div class="panel">
         <h4>Send us a message</h4>
@@ -438,37 +423,6 @@ footer a:hover{color:#fff}
     </div>
   </section>
 
-  <details class="owner-tools">
-    <summary>🔧 Owner tools — profit calculator (demo only, hide before launch)</summary>
-    <div class="owner-grid">
-      <ol class="flow">
-        <li><b>1.</b> The customer orders on the website and the order arrives on your WhatsApp.</li>
-        <li><b>2.</b> You confirm by call or WhatsApp: “Your parcel is on its way, please keep the payment ready.”</li>
-        <li><b>3.</b> You place the same order with your supplier, commission set, using the customer's name and address.</li>
-        <li><b>4.</b> The customer receives the parcel and pays Cash on Delivery.</li>
-        <li><b>5.</b> Your commission is credited to your account. You never buy stock yourself.</li>
-      </ol>
-      <div class="calc">
-        <h4>Check your profit</h4>
-        <p>Change the numbers to see the final price and how much you earn on each order.</p>
-        <form class="form" onsubmit="return false">
-          <label for="base">Supplier price (Rs)</label>
-          <input id="base" type="number" value="800" min="0" inputmode="numeric">
-          <label for="commission">Your commission (Rs)</label>
-          <input id="commission" type="number" value="250" min="0" inputmode="numeric">
-          <label for="deliveryFee">Delivery charges (Rs)</label>
-          <input id="deliveryFee" type="number" value="250" min="0" inputmode="numeric">
-        </form>
-        <div class="calc-out">
-          <div><span>Price to list on the website</span><b id="finalPrice">Rs 1,050</b></div>
-          <div><span>Customer pays in total (with delivery)</span><b id="customerTotal">Rs 1,300</b></div>
-          <div class="big"><span>Your profit per order</span><span id="profit">Rs 250</span></div>
-          <div><span>Profit on 10 orders</span><b id="profit10">Rs 2,500</b></div>
-        </div>
-      </div>
-    </div>
-    <div class="warn"><b>Important:</b> If a customer refuses the parcel, you can lose more than your profit — delivery and return charges may be deducted, and repeated refusals can harm your supplier account. Always confirm every order by phone first, and for expensive items, collect the delivery charges in advance via JazzCash or Easypaisa.</div>
-  </details>
 
 </main>
 
@@ -497,8 +451,8 @@ footer a:hover{color:#fff}
         <h5>Get in touch</h5>
         <ul>
           <li>🌐 100% online store — delivery across Umerkot &amp; Pakistan</li>
-          <li>💬 WhatsApp: <a href="tel:+923000000000">0300-0000000</a></li>
-          <li>📞 <a href="tel:+923000000000">0300-0000000</a></li>
+          <li>💬 WhatsApp: <a href="https://wa.me/923378731813" target="_blank" rel="noopener">0337-8731813</a></li>
+          <li>📞 <a href="tel:+923378731813">0337-8731813</a></li>
           <li>✉️ <a href="mailto:hello@umerkotbazar.pk">hello@umerkotbazar.pk</a></li>
         </ul>
       </div>
@@ -510,7 +464,7 @@ footer a:hover{color:#fff}
   </div>
 </footer>
 
-<a class="wa-float" id="waFloat" href="#" target="_blank" rel="noopener">💬 WhatsApp us</a>
+<a class="wa-float" id="waFloat" href="https://wa.me/923378731813" target="_blank" rel="noopener">💬 WhatsApp us</a>
 
 <div class="overlay" id="overlay"></div>
 
@@ -563,8 +517,8 @@ footer a:hover{color:#fff}
 <div class="toast" id="toast"></div>
 
 <script>
-/* ===== Editable shop settings — put your real WhatsApp number here ===== */
-var WA_NUMBER = "923000000000"; /* placeholder: country code + number, no + or spaces */
+/* ===== Shop settings ===== */
+var WA_NUMBER = "923378731813"; /* shop WhatsApp: country code + number, no + or spaces */
 var DELIVERY_FEE = 250;
 var FREE_DELIVERY_FROM = 3000;
 
@@ -1944,19 +1898,6 @@ byId("contactForm").addEventListener("submit", function(e){
   window.open(waLink(text), "_blank");
 });
 
-/* ===== Owner profit calculator ===== */
-function calc(){
-  var base = Math.max(0, Number(byId("base").value) || 0);
-  var comm = Math.max(0, Number(byId("commission").value) || 0);
-  var fee  = Math.max(0, Number(byId("deliveryFee").value) || 0);
-  byId("finalPrice").textContent = rs(base + comm);
-  byId("customerTotal").textContent = rs(base + comm + fee);
-  byId("profit").textContent = rs(comm);
-  byId("profit10").textContent = rs(comm * 10);
-}
-["base","commission","deliveryFee"].forEach(function(id){
-  byId(id).addEventListener("input", calc);
-});
 
 /* ===== WhatsApp links ===== */
 byId("waFloat").href = waLink("Assalam-o-Alaikum! I have a question about Umerkot Bazar products.");
@@ -1966,7 +1907,6 @@ renderCategories();
 renderDeals();
 renderProducts();
 renderCart();
-calc();
 </script>
 </body>
 </html>
