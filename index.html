@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="color-scheme" content="light">
-<meta name="description" content="Umerkot Store — online shopping in Umerkot, Sindh. 100 products, Cash on Delivery, 7-day easy returns, home delivery in 3–5 days.">
+<meta name="description" content="Umerkot Store — online shopping in Umerkot, Sindh. Free delivery, Cash on Delivery, 7-day easy returns, home delivery in 3–5 days.">
 <link rel="icon" href="data:,">
 <title>Umerkot Store — Online Shopping in Umerkot | Cash on Delivery</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -329,7 +329,7 @@ button:disabled{opacity:.55;cursor:not-allowed}
 </head>
 <body>
 
-<div class="topstrip">Online shopping in Umerkot &nbsp;•&nbsp; <b>Pay cash on arrival</b> &nbsp;•&nbsp; <span class="return-days">7</span> days easy return &nbsp;•&nbsp; Free delivery on <span class="free-from-text">Rs 3,000</span>+</div>
+<div class="topstrip">Online shopping in Umerkot &nbsp;•&nbsp; <b>Pay cash on arrival</b> &nbsp;•&nbsp; <span class="return-days">7</span> days easy return &nbsp;•&nbsp; <span id="topDelivery"><b>Free delivery</b> on every order</span></div>
 
 <header>
   <div class="wrap head">
@@ -339,7 +339,7 @@ button:disabled{opacity:.55;cursor:not-allowed}
     </a>
     <label class="search">
       <span aria-hidden="true">🔍</span>
-      <input id="search" type="search" placeholder="Search 100 products… earbuds, kettle, blanket, shoes" aria-label="Search products">
+      <input id="search" type="search" placeholder="Search products…" aria-label="Search products">
       <button class="go" type="button" id="searchGo">Search</button>
     </label>
     <button class="cart-btn" id="openCart" type="button">🛒 Cart <span class="cart-count" id="cartCount">0</span></button>
@@ -352,17 +352,17 @@ button:disabled{opacity:.55;cursor:not-allowed}
   <div class="hero">
     <div class="hero-grid">
       <div>
-        <div class="hero-pill"><i></i> Umerkot, Sindh &nbsp;•&nbsp; Cash on Delivery</div>
+        <div class="hero-pill"><i></i> <span id="heroPillText">Umerkot, Sindh &nbsp;•&nbsp; Free Delivery &nbsp;•&nbsp; Cash on Delivery</span></div>
         <h2>Online shopping in Umerkot, <span class="o">pay cash on delivery.</span></h2>
-        <p><span class="product-count">100</span> products for your home, kitchen, mobile and family. Order in one click and <b>pay only when your parcel arrives</b> at your door — no advance payment, no hassle.</p>
+        <p><span class="product-count">…</span> products for your home, kitchen, mobile and family. Order in one click and <b>pay only when your parcel arrives</b> at your door — no advance payment, no hassle.</p>
         <div class="hero-actions">
           <a class="btn btn-orange" href="#products">Shop all products &rarr;</a>
           <a class="btn btn-white" href="#deals">Today's deals</a>
         </div>
       </div>
       <div class="hero-imgs">
-        <figure id="heroFig1"><img id="heroImg1" src="data:image/webp;base64,UklGRiADAABXRUJQVlA4IBQDAACwKwCdASqQAekAPp1OokylpCqlorlJAVATiWlu6B/IyeLZaogdAKZfzL+ZfzL+ZfzMI2a9anEKG854bty9uXq85ZpHqBOTzxzKgbYebE92qPXtlc/n3E12euWn0cG+GjoMAWeamdxjuPCHkzm9lhO/vzHUkn/X2YAZIKhHX5gSIDgGbWpyAYJ7MUnlW6mR2muyboOiE4pEJZ386pqBD3W8DY5e3L25ZHL25epB/ffqRt0p0v+r39zXA4HKDLhI75KRAS3JnWzDpvFBMI+fYTPNie45iJxQX+a5pmJVz3FOl+aIdhzQGRVzDHdhGq2g7mx3L+ZhGs64RjDtZ1jdfm5yWlrzgzaAAxtie7SM3V0rzV2LF4xrya014LO/ylMsbXCp36s/lvErg95NMQy53WrzMEXHdnDdkPkt12+RzPig0zQJ3cZSfaGYa+XjEBwGNt63AkqaiAvQ4pl/OmIZtDNoZtDNoZroAP78606nZWigsTaFv5wtsvhdKcDd3+CRJkc1bhIKS39UMIVMZ1APdgZGA+5HsJP4yh2mRAezz5TT3hTj1Th9awKj/neQIp2f1vfwIxZOECzljQhzLMX1OJWQrTWVOAAbhgmJ4/rZ/3ooSY+oKKi+Sd3wA9RpWlSpSjrH8r4NGwytGJEfjtncp8OBvB1UrtdE0FGOVDWjOJsYNFuGyUTsWxHs16mKfZhgl9gY5d5SlW18Z5d/7YzXON0wpSri9Z0rwPNxniClX+ZWKfe5Jy0OK5SXjYhq3WgRpEDFw8CsSesm7I7HkmbOqlMwuEUGupJ1CsWHj7LCizKlNCWipYxmxA8nsJKglZ/rVDFqva04Ma9mlvOP8tPNly1uHZkCVP7Rpngbm12QSdPALne1w9ywklpr6UPmcT23qhG+UMYxa3YFSjAevwujBFPCsXje4b0q9w0Y81g8dbzHKTAp+7x+IvE/q/HCG6UnOEtpRflhIR/qQCS6g/6ey78nOZvBxjTcwhF4ZSXx28f9K0uJhYETUFTKyZehNnN4Jarzx0GrlqZFORdW9SwECTooAAAAAA==" alt="Wireless earbuds" width="400" height="300" loading="eager" fetchpriority="high" decoding="async"><figcaption><span id="heroName1" style="color:inherit">Wireless Earbuds</span> <span id="heroPrice1">Rs 1,499</span></figcaption></figure>
-        <figure id="heroFig2"><img id="heroImg2" src="data:image/webp;base64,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" alt="Air fryer" width="400" height="300" loading="eager" decoding="async"><figcaption><span id="heroName2" style="color:inherit">Air Fryer</span> <span id="heroPrice2">Rs 11,999</span></figcaption></figure>
+        <figure id="heroFig1" style="display:none"><img id="heroImg1" src="data:image/webp;base64,UklGRiADAABXRUJQVlA4IBQDAACwKwCdASqQAekAPp1OokylpCqlorlJAVATiWlu6B/IyeLZaogdAKZfzL+ZfzL+ZfzMI2a9anEKG854bty9uXq85ZpHqBOTzxzKgbYebE92qPXtlc/n3E12euWn0cG+GjoMAWeamdxjuPCHkzm9lhO/vzHUkn/X2YAZIKhHX5gSIDgGbWpyAYJ7MUnlW6mR2muyboOiE4pEJZ386pqBD3W8DY5e3L25ZHL25epB/ffqRt0p0v+r39zXA4HKDLhI75KRAS3JnWzDpvFBMI+fYTPNie45iJxQX+a5pmJVz3FOl+aIdhzQGRVzDHdhGq2g7mx3L+ZhGs64RjDtZ1jdfm5yWlrzgzaAAxtie7SM3V0rzV2LF4xrya014LO/ylMsbXCp36s/lvErg95NMQy53WrzMEXHdnDdkPkt12+RzPig0zQJ3cZSfaGYa+XjEBwGNt63AkqaiAvQ4pl/OmIZtDNoZtDNoZroAP78606nZWigsTaFv5wtsvhdKcDd3+CRJkc1bhIKS39UMIVMZ1APdgZGA+5HsJP4yh2mRAezz5TT3hTj1Th9awKj/neQIp2f1vfwIxZOECzljQhzLMX1OJWQrTWVOAAbhgmJ4/rZ/3ooSY+oKKi+Sd3wA9RpWlSpSjrH8r4NGwytGJEfjtncp8OBvB1UrtdE0FGOVDWjOJsYNFuGyUTsWxHs16mKfZhgl9gY5d5SlW18Z5d/7YzXON0wpSri9Z0rwPNxniClX+ZWKfe5Jy0OK5SXjYhq3WgRpEDFw8CsSesm7I7HkmbOqlMwuEUGupJ1CsWHj7LCizKlNCWipYxmxA8nsJKglZ/rVDFqva04Ma9mlvOP8tPNly1uHZkCVP7Rpngbm12QSdPALne1w9ywklpr6UPmcT23qhG+UMYxa3YFSjAevwujBFPCsXje4b0q9w0Y81g8dbzHKTAp+7x+IvE/q/HCG6UnOEtpRflhIR/qQCS6g/6ey78nOZvBxjTcwhF4ZSXx28f9K0uJhYETUFTKyZehNnN4Jarzx0GrlqZFORdW9SwECTooAAAAAA==" alt="Wireless earbuds" width="400" height="300" loading="eager" fetchpriority="high" decoding="async"><figcaption><span id="heroName1" style="color:inherit"></span> <span id="heroPrice1"></span></figcaption></figure>
+        <figure id="heroFig2" style="display:none"><img id="heroImg2" src="data:image/webp;base64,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" alt="Air fryer" width="400" height="300" loading="eager" decoding="async"><figcaption><span id="heroName2" style="color:inherit"></span> <span id="heroPrice2"></span></figcaption></figure>
       </div>
     </div>
   </div>
@@ -370,7 +370,7 @@ button:disabled{opacity:.55;cursor:not-allowed}
   <div class="trustbar">
     <div><span class="ic">💵</span><span><b>Pay cash on arrival</b><span>Cash on Delivery — no advance payment needed.</span></span></div>
     <div><span class="ic">↩️</span><span><b><span class="return-days">7</span> days easy return</b><span>Damaged or wrong item? Return within <span class="return-days">7</span> days.</span></span></div>
-    <div><span class="ic">🚚</span><span><b>Delivery in 3–5 days</b><span>Home delivery across Umerkot after confirmation.</span></span></div>
+    <div><span class="ic">🚚</span><span><b id="trustDeliveryTitle">Free delivery in 3–5 days</b><span id="trustDeliveryText">Free home delivery across Umerkot after confirmation.</span></span></div>
     <div><span class="ic">💬</span><span><b>WhatsApp support</b><span>Order help and tracking on WhatsApp.</span></span></div>
   </div>
 
@@ -381,14 +381,14 @@ button:disabled{opacity:.55;cursor:not-allowed}
 
   <section id="deals">
     <div class="deals-band">
-      <div class="sec-head"><div><h3>⚡ Flash <span class="o">deals</span></h3><p>Biggest discounts right now — while stock lasts.</p></div></div>
+      <div class="sec-head"><div><h3 id="dealTitle">⚡ Flash <span class="o">deals</span></h3><p id="dealSub">Biggest discounts right now — while stock lasts.</p></div></div>
       <div class="grid deals" id="dealGrid"><div class="skel-card" aria-hidden="true"><div class="skel skel-pic"></div><div class="skel-body"><div class="skel skel-line"></div><div class="skel skel-line w60"></div><div class="skel skel-line w40"></div></div></div><div class="skel-card" aria-hidden="true"><div class="skel skel-pic"></div><div class="skel-body"><div class="skel skel-line"></div><div class="skel skel-line w60"></div><div class="skel skel-line w40"></div></div></div><div class="skel-card" aria-hidden="true"><div class="skel skel-pic"></div><div class="skel-body"><div class="skel skel-line"></div><div class="skel skel-line w60"></div><div class="skel skel-line w40"></div></div></div><div class="skel-card" aria-hidden="true"><div class="skel skel-pic"></div><div class="skel-body"><div class="skel skel-line"></div><div class="skel skel-line w60"></div><div class="skel skel-line w40"></div></div></div></div>
     </div>
   </section>
 
   <section id="products">
     <div class="sec-head">
-      <div><h3>All <span class="v">products</span></h3><p><span class="product-count">100</span> products for your home, kitchen, mobile and family — prices in PKR, pay cash on delivery.</p></div>
+      <div><h3>All <span class="v">products</span></h3><p><span class="product-count">…</span> products for your home, kitchen, mobile and family — prices in PKR, pay cash on delivery.</p></div>
     </div>
     <div class="toolbar">
       <div class="chips" id="chips"></div>
@@ -437,7 +437,7 @@ button:disabled{opacity:.55;cursor:not-allowed}
         <ul>
           <li><b>Delivery area:</b> Umerkot city and nearby areas in Sindh.</li>
           <li><b>Delivery time:</b> 3–5 working days after order confirmation.</li>
-          <li><b>Delivery charges:</b> <span class="delivery-fee-text">Rs 250</span> flat. <b>Free delivery</b> on orders of <span class="free-from-text">Rs 3,000</span> or more.</li>
+          <li id="deliveryChargesLine"><b>Delivery charges:</b> <b>Free delivery</b> on every order — no delivery charges.</li>
           <li><b>Payment:</b> Cash on Delivery. Please keep the exact amount ready.</li>
           <li>We message you on WhatsApp when your parcel is dispatched.</li>
         </ul>
@@ -466,6 +466,7 @@ button:disabled{opacity:.55;cursor:not-allowed}
         <h4>Our promise</h4>
         <ul>
           <li>Honest prices in PKR, shown before you order — no hidden charges.</li>
+          <li class="delivery-promise">Free delivery on every order.</li>
           <li>Cash on Delivery on every order.</li>
           <li>Friendly WhatsApp support for every order.</li>
           <li>Easy <span class="return-days">7</span>-day returns for damaged or wrong items.</li>
@@ -478,7 +479,7 @@ button:disabled{opacity:.55;cursor:not-allowed}
     <div class="sec-head"><div><h3>Frequently asked <span class="v">questions</span></h3><p>Answers to the questions customers ask most.</p></div></div>
     <details><summary>When do I pay?</summary><p>Pay the delivery rider in cash when your parcel arrives at your home. No advance payment is required.</p></details>
     <details><summary>How long does delivery take?</summary><p>Delivery usually takes 3–5 working days after your order is confirmed. We message you on WhatsApp when your parcel is dispatched.</p></details>
-    <details><summary>How much are the delivery charges?</summary><p>Delivery within Umerkot is <span class="delivery-fee-text">Rs 250</span>. Orders of <span class="free-from-text">Rs 3,000</span> or more get free delivery.</p></details>
+    <details><summary>How much are the delivery charges?</summary><p id="faqDelivery">Delivery is <b>free</b> on every order within Umerkot — no delivery charges.</p></details>
     <details><summary>What if the product is damaged or wrong?</summary><p>Check your parcel on arrival. If the product is damaged or incorrect, send us a photo on WhatsApp within <span class="return-days">7</span> days and we will arrange a return or replacement. Used products cannot be returned.</p></details>
     <details><summary>Can I order on WhatsApp instead?</summary><p>Yes. Tap the green WhatsApp button on any product, or message us the product name and your address — we will confirm your order there.</p></details>
     <details><summary>Do you deliver outside Umerkot?</summary><p>Right now we focus on Umerkot city and nearby areas. Message us on WhatsApp to ask about delivery to your area.</p></details>
@@ -516,7 +517,7 @@ button:disabled{opacity:.55;cursor:not-allowed}
     <div class="foot-grid">
       <div>
         <div class="brand" id="footBrand">Umerkot<span>Store</span></div>
-        <p style="margin:10px 0 0">Online shopping for Umerkot, Sindh. <span class="product-count">100</span> products, Cash on Delivery, <span class="return-days">7</span>-day easy returns and friendly WhatsApp support.</p>
+        <p style="margin:10px 0 0">Online shopping for Umerkot, Sindh. <span class="product-count">…</span> products, free delivery, Cash on Delivery, <span class="return-days">7</span>-day easy returns and friendly WhatsApp support.</p>
       </div>
       <div>
         <h5>Shop</h5>
@@ -565,7 +566,7 @@ button:disabled{opacity:.55;cursor:not-allowed}
     <div id="checkout" style="display:none">
       <div class="totals">
         <div><span>Subtotal</span><b id="subTotal">Rs 0</b></div>
-        <div><span>Delivery</span><b id="delTotal">Rs 250</b></div>
+        <div><span>Delivery</span><b id="delTotal">FREE</b></div>
         <div class="grand"><span>Total to pay</span><span id="grandTotal">Rs 0</span></div>
       </div>
       <div class="free-note" id="freeNote"></div>
@@ -777,11 +778,11 @@ button:disabled{opacity:.55;cursor:not-allowed}
               <div class="admin-form-grid">
                 <div>
                   <label for="sfDelivery">Delivery charges (Rs)</label>
-                  <input id="sfDelivery" type="number" min="0" step="1" placeholder="250">
+                  <input id="sfDelivery" type="number" min="0" step="1" placeholder="0 = free delivery">
                 </div>
                 <div>
-                  <label for="sfFree">Free delivery from (Rs)</label>
-                  <input id="sfFree" type="number" min="0" step="1" placeholder="3000">
+                  <label for="sfFree">Free delivery from (Rs, 0 = free for all)</label>
+                  <input id="sfFree" type="number" min="0" step="1" placeholder="0 = free for all">
                 </div>
                 <div>
                   <label for="sfReturn">Return days</label>
@@ -809,12 +810,12 @@ button:disabled{opacity:.55;cursor:not-allowed}
 <script>
 /* ===== Umerkot Store — connected to Supabase =====
    Storefront, checkout and admin all read/write the live database.
-   The starter catalog below is only shown until the first real
-   product is added in the admin panel, so the shop never looks empty. */
+   The starter catalog below is only shown if the database is empty
+   or cannot be loaded; once real products exist, only they are shown. */
 var SUPABASE_URL = "https://srvkdvcwfqukvoiiggcp.supabase.co";
 var SUPABASE_KEY = "sb_publishable_8kTVhtG7zrwgRAXRxFeBMg_6l6IePy7"; /* publishable key: safe in frontend, protected by RLS */
 var sb = null;          /* set once the Supabase library arrives (async) */
-var sbLoading = true;   /* fallback catalog renders immediately meanwhile */
+var sbLoading = true;   /* skeletons show meanwhile, never dummy products */
 function initSupabase(){
   sbLoading = false;
   try {
@@ -828,15 +829,16 @@ function initSupabase(){
   }
 }
 function loadSupabaseLibrary(){
+  setTimeout(function(){ if(!storefrontReady) activateFallbackCatalog(); }, 10000);
   var tag = document.createElement("script");
   tag.src = "https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2";
   tag.async = true;
   tag.onload = initSupabase;
-  tag.onerror = function(){ sbLoading = false; sb = null; };
+  tag.onerror = function(){ sbLoading = false; sb = null; activateFallbackCatalog(); };
   document.head.appendChild(tag);
 }
 
-var SETTINGS = {shopName:"Umerkot Store", whatsapp:"923378731813", deliveryFee:250, freeDeliveryFrom:3000, returnDays:7};
+var SETTINGS = {shopName:"Umerkot Store", whatsapp:"923378731813", deliveryFee:0, freeDeliveryFrom:0, returnDays:7};
 var WA_NUMBER = String(SETTINGS.whatsapp);
 var DELIVERY_FEE = SETTINGS.deliveryFee;
 var FREE_DELIVERY_FROM = SETTINGS.freeDeliveryFrom;
@@ -1957,9 +1959,13 @@ var FALLBACK_PRODUCTS = [
 ];
 FALLBACK_PRODUCTS.forEach(function(p){ if(p.id === 1 || p.id === 57) p.hero = true; });
 
-var CATEGORIES = JSON.parse(JSON.stringify(FALLBACK_CATEGORIES));
-var PRODUCTS = JSON.parse(JSON.stringify(FALLBACK_PRODUCTS));
+/* Start empty (skeletons on screen) until Supabase answers. The fallback
+   catalog is only activated if the database is empty or loading fails,
+   so old dummy products never flash before the real ones arrive. */
+var CATEGORIES = [{key:"all", label:"All Products", img:"data:image/webp;base64,UklGRiADAABXRUJQVlA4IBQDAACwKwCdASqQAekAPp1OokylpCqlorlJAVATiWlu6B/IyeLZaogdAKZfzL+ZfzL+ZfzMI2a9anEKG854bty9uXq85ZpHqBOTzxzKgbYebE92qPXtlc/n3E12euWn0cG+GjoMAWeamdxjuPCHkzm9lhO/vzHUkn/X2YAZIKhHX5gSIDgGbWpyAYJ7MUnlW6mR2muyboOiE4pEJZ386pqBD3W8DY5e3L25ZHL25epB/ffqRt0p0v+r39zXA4HKDLhI75KRAS3JnWzDpvFBMI+fYTPNie45iJxQX+a5pmJVz3FOl+aIdhzQGRVzDHdhGq2g7mx3L+ZhGs64RjDtZ1jdfm5yWlrzgzaAAxtie7SM3V0rzV2LF4xrya014LO/ylMsbXCp36s/lvErg95NMQy53WrzMEXHdnDdkPkt12+RzPig0zQJ3cZSfaGYa+XjEBwGNt63AkqaiAvQ4pl/OmIZtDNoZtDNoZroAP78606nZWigsTaFv5wtsvhdKcDd3+CRJkc1bhIKS39UMIVMZ1APdgZGA+5HsJP4yh2mRAezz5TT3hTj1Th9awKj/neQIp2f1vfwIxZOECzljQhzLMX1OJWQrTWVOAAbhgmJ4/rZ/3ooSY+oKKi+Sd3wA9RpWlSpSjrH8r4NGwytGJEfjtncp8OBvB1UrtdE0FGOVDWjOJsYNFuGyUTsWxHs16mKfZhgl9gY5d5SlW18Z5d/7YzXON0wpSri9Z0rwPNxniClX+ZWKfe5Jy0OK5SXjYhq3WgRpEDFw8CsSesm7I7HkmbOqlMwuEUGupJ1CsWHj7LCizKlNCWipYxmxA8nsJKglZ/rVDFqva04Ma9mlvOP8tPNly1uHZkCVP7Rpngbm12QSdPALne1w9ywklpr6UPmcT23qhG+UMYxa3YFSjAevwujBFPCsXje4b0q9w0Y81g8dbzHKTAp+7x+IvE/q/HCG6UnOEtpRflhIR/qQCS6g/6ey78nOZvBxjTcwhF4ZSXx28f9K0uJhYETUFTKyZehNnN4Jarzx0GrlqZFORdW9SwECTooAAAAAA=="}];
+var PRODUCTS = [];
 var usingDbProducts = false;
+var storefrontReady = false;
 var ORDERS = [];            /* admin: orders from the database */
 var ADMIN_PRODUCTS = [];    /* admin: raw product rows (incl. inactive) */
 var ADMIN_CATEGORIES = [];  /* admin: raw category rows (incl. inactive) */
@@ -1994,6 +2000,11 @@ function productById(id){
 }
 function waLink(text){ return "https://wa.me/" + WA_NUMBER + "?text=" + encodeURIComponent(text); }
 function discountOf(p){ return p.old > p.price ? 1 - p.price/p.old : 0; }
+function isFreeDelivery(){ return DELIVERY_FEE === 0 || FREE_DELIVERY_FROM === 0; }
+function deliveryChargeFor(subtotal){
+  if(isFreeDelivery() || subtotal >= FREE_DELIVERY_FROM) return 0;
+  return DELIVERY_FEE;
+}
 
 /* ===== Storefront rendering ===== */
 function cardHTML(p){
@@ -2010,7 +2021,7 @@ function cardHTML(p){
     + '<div class="stars">★★★★★ <span>' + (sold ? (p.rating || 4.5).toFixed(1) + ' • ' + sold + ' sold' : esc(catLabel(p.cat))) + '</span></div>'
     + '<div class="price-row"><span class="price">' + rs(p.price) + '</span>'
     + (p.old > p.price ? '<span class="old">' + rs(p.old) + '</span>' : '') + '</div>'
-    + '<div class="delivery">' + (out ? 'Currently out of stock' : 'Cash on Delivery • 3–5 days') + '</div>'
+    + '<div class="delivery">' + (out ? 'Currently out of stock' : (isFreeDelivery() ? 'Free Delivery • Cash on Delivery • 3–5 days' : 'Cash on Delivery • 3–5 days')) + '</div>'
     + '<div class="actions">'
     + '<button class="add" type="button" ' + (out ? 'disabled ' : '') + 'onclick="addToCart(\'' + p.id + '\',1,false)">Add to Cart</button>'
     + '<button class="order-now" type="button" ' + (out ? 'disabled ' : '') + 'onclick="addToCart(\'' + p.id + '\',1,true)">' + (out ? 'Out of Stock' : 'Order Now') + '</button>'
@@ -2037,6 +2048,7 @@ function productListKey(){
     + byId("search").value.trim().toLowerCase();
 }
 function renderProducts(){
+  if(!storefrontReady) return; /* keep skeletons until DB answers */
   var list = filteredProducts();
   var key = productListKey();
   var grid = byId("grid");
@@ -2089,9 +2101,26 @@ if("IntersectionObserver" in window){
 }
 
 function renderDeals(){
-  /* Always show the biggest discounts straight away — images are lazy,
-     so this costs nothing until the section is scrolled into view. */
-  var deals = PRODUCTS.slice().sort(function(a,b){ return discountOf(b)-discountOf(a); }).slice(0,4);
+  if(!storefrontReady) return;
+  var section = byId("deals");
+  if(!PRODUCTS.length){ section.style.display = "none"; return; }
+  section.style.display = "";
+  var discounted = PRODUCTS.filter(function(p){ return discountOf(p) > 0; })
+    .sort(function(a,b){ return discountOf(b)-discountOf(a); });
+  var deals, title, sub;
+  if(discounted.length){
+    deals = discounted.slice(0,4);
+    title = '⚡ Flash <span class="o">deals</span>';
+    sub = "Biggest discounts right now — while stock lasts.";
+  } else {
+    var featured = PRODUCTS.filter(function(p){ return p.featured; });
+    deals = (featured.length ? featured : PRODUCTS).slice(0,4);
+    title = '⭐ Featured <span class="o">products</span>';
+    sub = isFreeDelivery() ? "Hand-picked for you — free delivery on every order."
+                           : "Hand-picked for you — pay cash on delivery.";
+  }
+  byId("dealTitle").innerHTML = title;
+  byId("dealSub").textContent = sub;
   byId("dealGrid").innerHTML = deals.map(cardHTML).join("");
 }
 
@@ -2109,18 +2138,23 @@ function setCategory(key, scroll){
 }
 
 function renderCategories(){
-  byId("chips").innerHTML = CATEGORIES.map(function(c){
+  var visibleCats = CATEGORIES.filter(function(c){
+    return c.key === "all" || PRODUCTS.some(function(p){ return p.cat === c.key; });
+  });
+  byId("chips").innerHTML = visibleCats.map(function(c){
     return '<button class="chip' + (c.key===activeCat ? " active" : "") + '" data-cat="' + esc(c.key) + '" type="button">' + esc(c.label) + '</button>';
   }).join("");
-  byId("catNav").innerHTML = CATEGORIES.map(function(c){
+  byId("catNav").innerHTML = visibleCats.map(function(c){
     return '<button data-cat="' + esc(c.key) + '" type="button" class="' + (c.key===activeCat ? "active" : "") + '">' + esc(c.label) + '</button>';
   }).join("");
-  byId("tiles").innerHTML = CATEGORIES.filter(function(c){ return c.key !== "all"; }).map(function(c){
-    var n = PRODUCTS.filter(function(p){ return p.cat === c.key; }).length;
+  byId("tiles").innerHTML = visibleCats.filter(function(c){ return c.key !== "all"; }).map(function(c){
+    var inCat = PRODUCTS.filter(function(p){ return p.cat === c.key; });
+    var n = inCat.length;
+    var tileImg = (inCat[0] && inCat[0].img) || c.img;
     return '<button class="tile" type="button" onclick="setCategory(\'' + esc(c.key) + '\',true)">'
-      + '<img src="' + esc(c.img) + '" alt="' + esc(c.label) + '" width="124" height="124" loading="lazy" decoding="async"><b>' + esc(c.label) + '</b><span>' + n + ' products</span></button>';
+      + '<img src="' + esc(tileImg) + '" alt="' + esc(c.label) + '" width="124" height="124" loading="lazy" decoding="async"><b>' + esc(c.label) + '</b><span>' + n + ' products</span></button>';
   }).join("");
-  byId("footCats").innerHTML = CATEGORIES.filter(function(c){ return c.key !== "all"; }).map(function(c){
+  byId("footCats").innerHTML = visibleCats.filter(function(c){ return c.key !== "all"; }).map(function(c){
     return '<li><a href="#products" onclick="setCategory(\'' + esc(c.key) + '\',false)">' + esc(c.label) + '</a></li>';
   }).join("");
 }
@@ -2144,7 +2178,7 @@ function openProduct(id){
     + (p.old > p.price ? '<span class="old">' + rs(p.old) + '</span><span class="off" style="position:static">Save ' + rs(p.old - p.price) + '</span>' : '') + '</div>'
     + '<div class="mpoints">'
     + (out ? '<span><i>!</i> Out of stock — message us on WhatsApp to ask when it is back</span>' : '<span><i>✓</i> In stock — Cash on Delivery, pay when it arrives</span>')
-    + '<span><i>✓</i> Delivery in 3–5 days in Umerkot (Rs ' + DELIVERY_FEE + ', free over Rs ' + FREE_DELIVERY_FROM.toLocaleString("en-PK") + ')</span>'
+    + '<span><i>✓</i> ' + (isFreeDelivery() ? 'Free delivery in 3–5 days in Umerkot — no delivery charges' : 'Delivery in 3–5 days in Umerkot (' + rs(DELIVERY_FEE) + ', free over ' + rs(FREE_DELIVERY_FROM) + ')') + '</span>'
     + '<span><i>✓</i> ' + SETTINGS.returnDays + '-day easy return for damaged or wrong items</span></div>'
     + '<div class="mqty">Quantity <span class="qty">'
     + '<button type="button" onclick="changeModalQty(-1)" aria-label="Decrease quantity">−</button>'
@@ -2193,13 +2227,15 @@ function renderCart(){
   var sub = cartSubtotal();
   byId("cartEmpty").style.display = sub ? "none" : "block";
   byId("checkout").style.display = sub ? "block" : "none";
-  var del = sub >= FREE_DELIVERY_FROM ? 0 : DELIVERY_FEE;
+  var del = deliveryChargeFor(sub);
   byId("subTotal").textContent = rs(sub);
   byId("delTotal").textContent = del === 0 ? "FREE" : rs(del);
   byId("grandTotal").textContent = rs(sub + del);
-  byId("freeNote").textContent = del === 0
-    ? "🎉 You got free delivery because your order is over " + rs(FREE_DELIVERY_FROM) + "."
-    : "Free delivery on orders of " + rs(FREE_DELIVERY_FROM) + " or more. Add " + rs(FREE_DELIVERY_FROM - sub) + " more to qualify.";
+  byId("freeNote").textContent = isFreeDelivery()
+    ? "🎉 Free delivery on every order — you only pay for your products, in cash on delivery."
+    : (del === 0
+      ? "🎉 You got free delivery because your order is over " + rs(FREE_DELIVERY_FROM) + "."
+      : "Free delivery on orders of " + rs(FREE_DELIVERY_FROM) + " or more. Add " + rs(FREE_DELIVERY_FROM - sub) + " more to qualify.");
 }
 function toast(msg){
   var t = byId("toast");
@@ -2271,7 +2307,7 @@ byId("orderForm").addEventListener("submit", function(e){
   e.preventDefault();
   var sub = cartSubtotal();
   if(!sub) return;
-  var del = sub >= FREE_DELIVERY_FROM ? 0 : DELIVERY_FEE;
+  var del = deliveryChargeFor(sub);
   var items = [];
   PRODUCTS.forEach(function(p){
     if(cart[p.id]) items.push({product:p, qty:cart[p.id]});
@@ -2399,8 +2435,10 @@ function splitName(el, name){
 }
 function applySettings(){
   WA_NUMBER = normalizeWhats(SETTINGS.whatsapp);
-  DELIVERY_FEE = Number(SETTINGS.deliveryFee) || 0;
-  FREE_DELIVERY_FROM = Number(SETTINGS.freeDeliveryFrom) || 3000;
+  var feeVal = Number(SETTINGS.deliveryFee);
+  DELIVERY_FEE = isNaN(feeVal) ? 0 : feeVal;
+  var freeVal = Number(SETTINGS.freeDeliveryFrom);
+  FREE_DELIVERY_FROM = isNaN(freeVal) ? 0 : freeVal;
   document.title = SETTINGS.shopName + " — Online Shopping in Umerkot | Cash on Delivery";
   document.querySelectorAll("[data-shop-name]").forEach(function(el){ el.textContent = SETTINGS.shopName; });
   splitName(byId("logoName"), SETTINGS.shopName);
@@ -2413,11 +2451,39 @@ function applySettings(){
   byId("waFloat").href = waMsg;
   byId("waContact").href = waMsg;
   if(byId("footWa")) byId("footWa").href = waMsg;
-  document.querySelectorAll(".delivery-fee-text").forEach(function(el){ el.textContent = rs(DELIVERY_FEE); });
-  document.querySelectorAll(".free-from-text").forEach(function(el){ el.textContent = rs(FREE_DELIVERY_FROM); });
   document.querySelectorAll(".return-days").forEach(function(el){ el.textContent = SETTINGS.returnDays; });
-  document.querySelectorAll(".product-count").forEach(function(el){ el.textContent = PRODUCTS.length; });
-  byId("search").placeholder = "Search " + PRODUCTS.length + " products… earbuds, kettle, blanket, shoes";
+  var free = isFreeDelivery();
+  byId("topDelivery").innerHTML = free
+    ? "<b>Free delivery</b> on every order"
+    : "Free delivery on <b>" + rs(FREE_DELIVERY_FROM) + "</b>+";
+  byId("heroPillText").innerHTML = "Umerkot, Sindh &nbsp;•&nbsp; "
+    + (free ? "Free Delivery &nbsp;•&nbsp; " : "") + "Cash on Delivery";
+  byId("trustDeliveryTitle").textContent = free ? "Free delivery in 3–5 days" : "Delivery in 3–5 days";
+  byId("trustDeliveryText").textContent = free
+    ? "Free home delivery across Umerkot after confirmation."
+    : "Home delivery across Umerkot after confirmation.";
+  byId("deliveryChargesLine").innerHTML = free
+    ? "<b>Delivery charges:</b> <b>Free delivery</b> on every order — no delivery charges."
+    : "<b>Delivery charges:</b> " + rs(DELIVERY_FEE) + " flat. <b>Free delivery</b> on orders of " + rs(FREE_DELIVERY_FROM) + " or more.";
+  byId("faqDelivery").innerHTML = free
+    ? "Delivery is <b>free</b> on every order within Umerkot — no delivery charges."
+    : "Delivery within Umerkot is " + rs(DELIVERY_FEE) + ". Orders of " + rs(FREE_DELIVERY_FROM) + " or more get free delivery.";
+  document.querySelectorAll(".delivery-promise").forEach(function(el){
+    el.textContent = free ? "Free delivery on every order."
+      : "Free delivery on orders of " + rs(FREE_DELIVERY_FROM) + " or more.";
+  });
+  document.querySelectorAll(".product-count").forEach(function(el){
+    el.textContent = storefrontReady ? PRODUCTS.length : "…";
+  });
+  byId("search").placeholder = storefrontReady
+    ? "Search " + PRODUCTS.length + " products…"
+    : "Search products…";
+  var meta = document.querySelector('meta[name="description"]');
+  if(meta) meta.setAttribute("content", SETTINGS.shopName
+    + " — online shopping in Umerkot, Sindh. "
+    + (storefrontReady ? PRODUCTS.length + " products, " : "")
+    + (free ? "free delivery, " : "") + "Cash on Delivery, "
+    + SETTINGS.returnDays + "-day easy returns, home delivery in 3–5 days.");
 }
 function updateHero(){
   var heroes = PRODUCTS.filter(function(p){ return p.hero || p.featured; });
@@ -2465,12 +2531,16 @@ function applySettingsRow(row){
   SETTINGS.freeDeliveryFrom = row.free_delivery_above != null ? row.free_delivery_above : 3000;
   if(row.return_days) SETTINGS.returnDays = row.return_days;
 }
-function mapDbProduct(row){
+function mapDbProduct(row, catById){
+  var joined = row.categories && row.categories.slug ? row.categories : null;
+  var lookedUp = !joined && catById && row.category_id ? catById[row.category_id] : null;
+  var cat = joined || lookedUp;
   return {
     id: row.id,
     dbId: row.id,
     name: row.name,
-    cat: row.categories && row.categories.slug ? row.categories.slug : "general",
+    cat: cat && cat.slug ? cat.slug : "general",
+    catName: cat && cat.name ? cat.name : null,
     price: row.price,
     old: row.old_price && row.old_price > row.price ? row.old_price : row.price,
     img: row.image_url || "data:image/webp;base64,UklGRiADAABXRUJQVlA4IBQDAACwKwCdASqQAekAPp1OokylpCqlorlJAVATiWlu6B/IyeLZaogdAKZfzL+ZfzL+ZfzMI2a9anEKG854bty9uXq85ZpHqBOTzxzKgbYebE92qPXtlc/n3E12euWn0cG+GjoMAWeamdxjuPCHkzm9lhO/vzHUkn/X2YAZIKhHX5gSIDgGbWpyAYJ7MUnlW6mR2muyboOiE4pEJZ386pqBD3W8DY5e3L25ZHL25epB/ffqRt0p0v+r39zXA4HKDLhI75KRAS3JnWzDpvFBMI+fYTPNie45iJxQX+a5pmJVz3FOl+aIdhzQGRVzDHdhGq2g7mx3L+ZhGs64RjDtZ1jdfm5yWlrzgzaAAxtie7SM3V0rzV2LF4xrya014LO/ylMsbXCp36s/lvErg95NMQy53WrzMEXHdnDdkPkt12+RzPig0zQJ3cZSfaGYa+XjEBwGNt63AkqaiAvQ4pl/OmIZtDNoZtDNoZroAP78606nZWigsTaFv5wtsvhdKcDd3+CRJkc1bhIKS39UMIVMZ1APdgZGA+5HsJP4yh2mRAezz5TT3hTj1Th9awKj/neQIp2f1vfwIxZOECzljQhzLMX1OJWQrTWVOAAbhgmJ4/rZ/3ooSY+oKKi+Sd3wA9RpWlSpSjrH8r4NGwytGJEfjtncp8OBvB1UrtdE0FGOVDWjOJsYNFuGyUTsWxHs16mKfZhgl9gY5d5SlW18Z5d/7YzXON0wpSri9Z0rwPNxniClX+ZWKfe5Jy0OK5SXjYhq3WgRpEDFw8CsSesm7I7HkmbOqlMwuEUGupJ1CsWHj7LCizKlNCWipYxmxA8nsJKglZ/rVDFqva04Ma9mlvOP8tPNly1uHZkCVP7Rpngbm12QSdPALne1w9ywklpr6UPmcT23qhG+UMYxa3YFSjAevwujBFPCsXje4b0q9w0Y81g8dbzHKTAp+7x+IvE/q/HCG6UnOEtpRflhIR/qQCS6g/6ey78nOZvBxjTcwhF4ZSXx28f9K0uJhYETUFTKyZehNnN4Jarzx0GrlqZFORdW9SwECTooAAAAAA==",
@@ -2481,8 +2551,52 @@ function mapDbProduct(row){
     featured: !!row.is_featured
   };
 }
+function activateFallbackCatalog(){
+  /* Only for an empty database or a failed load — never merged with,
+     or shown ahead of, real database products. */
+  usingDbProducts = false;
+  storefrontReady = true;
+  PRODUCTS = JSON.parse(JSON.stringify(FALLBACK_PRODUCTS));
+  CATEGORIES = JSON.parse(JSON.stringify(FALLBACK_CATEGORIES));
+  for(var k in cart){ if(!productById(k)) delete cart[k]; }
+  renderStorefront();
+}
+function activateDbCatalog(rows, catRows){
+  /* Database has products: show ONLY these, everywhere. */
+  usingDbProducts = true;
+  storefrontReady = true;
+  var catById = {};
+  (catRows || []).forEach(function(c){ catById[c.id] = c; });
+  PRODUCTS = rows
+    .filter(function(r){ return r.is_active !== false; })
+    .map(function(r){ return mapDbProduct(r, catById); });
+  var usedSlugs = {};
+  PRODUCTS.forEach(function(pr){ usedSlugs[pr.cat] = pr; });
+  CATEGORIES = [{key:"all", label:"All Products", img:"data:image/webp;base64,UklGRiADAABXRUJQVlA4IBQDAACwKwCdASqQAekAPp1OokylpCqlorlJAVATiWlu6B/IyeLZaogdAKZfzL+ZfzL+ZfzMI2a9anEKG854bty9uXq85ZpHqBOTzxzKgbYebE92qPXtlc/n3E12euWn0cG+GjoMAWeamdxjuPCHkzm9lhO/vzHUkn/X2YAZIKhHX5gSIDgGbWpyAYJ7MUnlW6mR2muyboOiE4pEJZ386pqBD3W8DY5e3L25ZHL25epB/ffqRt0p0v+r39zXA4HKDLhI75KRAS3JnWzDpvFBMI+fYTPNie45iJxQX+a5pmJVz3FOl+aIdhzQGRVzDHdhGq2g7mx3L+ZhGs64RjDtZ1jdfm5yWlrzgzaAAxtie7SM3V0rzV2LF4xrya014LO/ylMsbXCp36s/lvErg95NMQy53WrzMEXHdnDdkPkt12+RzPig0zQJ3cZSfaGYa+XjEBwGNt63AkqaiAvQ4pl/OmIZtDNoZtDNoZroAP78606nZWigsTaFv5wtsvhdKcDd3+CRJkc1bhIKS39UMIVMZ1APdgZGA+5HsJP4yh2mRAezz5TT3hTj1Th9awKj/neQIp2f1vfwIxZOECzljQhzLMX1OJWQrTWVOAAbhgmJ4/rZ/3ooSY+oKKi+Sd3wA9RpWlSpSjrH8r4NGwytGJEfjtncp8OBvB1UrtdE0FGOVDWjOJsYNFuGyUTsWxHs16mKfZhgl9gY5d5SlW18Z5d/7YzXON0wpSri9Z0rwPNxniClX+ZWKfe5Jy0OK5SXjYhq3WgRpEDFw8CsSesm7I7HkmbOqlMwuEUGupJ1CsWHj7LCizKlNCWipYxmxA8nsJKglZ/rVDFqva04Ma9mlvOP8tPNly1uHZkCVP7Rpngbm12QSdPALne1w9ywklpr6UPmcT23qhG+UMYxa3YFSjAevwujBFPCsXje4b0q9w0Y81g8dbzHKTAp+7x+IvE/q/HCG6UnOEtpRflhIR/qQCS6g/6ey78nOZvBxjTcwhF4ZSXx28f9K0uJhYETUFTKyZehNnN4Jarzx0GrlqZFORdW9SwECTooAAAAAA=="}];
+  (catRows || [])
+    .filter(function(c){ return c.is_active !== false && usedSlugs[c.slug]; })
+    .forEach(function(c){
+      CATEGORIES.push({key:c.slug, label:c.name,
+        img:c.image_url || usedSlugs[c.slug].img || CATEGORY_IMAGES[c.slug] || "data:image/webp;base64,UklGRiADAABXRUJQVlA4IBQDAACwKwCdASqQAekAPp1OokylpCqlorlJAVATiWlu6B/IyeLZaogdAKZfzL+ZfzL+ZfzMI2a9anEKG854bty9uXq85ZpHqBOTzxzKgbYebE92qPXtlc/n3E12euWn0cG+GjoMAWeamdxjuPCHkzm9lhO/vzHUkn/X2YAZIKhHX5gSIDgGbWpyAYJ7MUnlW6mR2muyboOiE4pEJZ386pqBD3W8DY5e3L25ZHL25epB/ffqRt0p0v+r39zXA4HKDLhI75KRAS3JnWzDpvFBMI+fYTPNie45iJxQX+a5pmJVz3FOl+aIdhzQGRVzDHdhGq2g7mx3L+ZhGs64RjDtZ1jdfm5yWlrzgzaAAxtie7SM3V0rzV2LF4xrya014LO/ylMsbXCp36s/lvErg95NMQy53WrzMEXHdnDdkPkt12+RzPig0zQJ3cZSfaGYa+XjEBwGNt63AkqaiAvQ4pl/OmIZtDNoZtDNoZroAP78606nZWigsTaFv5wtsvhdKcDd3+CRJkc1bhIKS39UMIVMZ1APdgZGA+5HsJP4yh2mRAezz5TT3hTj1Th9awKj/neQIp2f1vfwIxZOECzljQhzLMX1OJWQrTWVOAAbhgmJ4/rZ/3ooSY+oKKi+Sd3wA9RpWlSpSjrH8r4NGwytGJEfjtncp8OBvB1UrtdE0FGOVDWjOJsYNFuGyUTsWxHs16mKfZhgl9gY5d5SlW18Z5d/7YzXON0wpSri9Z0rwPNxniClX+ZWKfe5Jy0OK5SXjYhq3WgRpEDFw8CsSesm7I7HkmbOqlMwuEUGupJ1CsWHj7LCizKlNCWipYxmxA8nsJKglZ/rVDFqva04Ma9mlvOP8tPNly1uHZkCVP7Rpngbm12QSdPALne1w9ywklpr6UPmcT23qhG+UMYxa3YFSjAevwujBFPCsXje4b0q9w0Y81g8dbzHKTAp+7x+IvE/q/HCG6UnOEtpRflhIR/qQCS6g/6ey78nOZvBxjTcwhF4ZSXx28f9K0uJhYETUFTKyZehNnN4Jarzx0GrlqZFORdW9SwECTooAAAAAA=="});
+      delete usedSlugs[c.slug];
+    });
+  /* Any product category missing from the categories table still gets
+     its own chip/tile, named from the product row itself. */
+  Object.keys(usedSlugs).forEach(function(slug){
+    var pr = usedSlugs[slug];
+    CATEGORIES.push({key:slug,
+      label:pr.catName || slug.replace(/-/g, " ").replace(/\b\w/g, function(ch){ return ch.toUpperCase(); }),
+      img:pr.img || CATEGORY_IMAGES[slug] || "data:image/webp;base64,UklGRiADAABXRUJQVlA4IBQDAACwKwCdASqQAekAPp1OokylpCqlorlJAVATiWlu6B/IyeLZaogdAKZfzL+ZfzL+ZfzMI2a9anEKG854bty9uXq85ZpHqBOTzxzKgbYebE92qPXtlc/n3E12euWn0cG+GjoMAWeamdxjuPCHkzm9lhO/vzHUkn/X2YAZIKhHX5gSIDgGbWpyAYJ7MUnlW6mR2muyboOiE4pEJZ386pqBD3W8DY5e3L25ZHL25epB/ffqRt0p0v+r39zXA4HKDLhI75KRAS3JnWzDpvFBMI+fYTPNie45iJxQX+a5pmJVz3FOl+aIdhzQGRVzDHdhGq2g7mx3L+ZhGs64RjDtZ1jdfm5yWlrzgzaAAxtie7SM3V0rzV2LF4xrya014LO/ylMsbXCp36s/lvErg95NMQy53WrzMEXHdnDdkPkt12+RzPig0zQJ3cZSfaGYa+XjEBwGNt63AkqaiAvQ4pl/OmIZtDNoZtDNoZroAP78606nZWigsTaFv5wtsvhdKcDd3+CRJkc1bhIKS39UMIVMZ1APdgZGA+5HsJP4yh2mRAezz5TT3hTj1Th9awKj/neQIp2f1vfwIxZOECzljQhzLMX1OJWQrTWVOAAbhgmJ4/rZ/3ooSY+oKKi+Sd3wA9RpWlSpSjrH8r4NGwytGJEfjtncp8OBvB1UrtdE0FGOVDWjOJsYNFuGyUTsWxHs16mKfZhgl9gY5d5SlW18Z5d/7YzXON0wpSri9Z0rwPNxniClX+ZWKfe5Jy0OK5SXjYhq3WgRpEDFw8CsSesm7I7HkmbOqlMwuEUGupJ1CsWHj7LCizKlNCWipYxmxA8nsJKglZ/rVDFqva04Ma9mlvOP8tPNly1uHZkCVP7Rpngbm12QSdPALne1w9ywklpr6UPmcT23qhG+UMYxa3YFSjAevwujBFPCsXje4b0q9w0Y81g8dbzHKTAp+7x+IvE/q/HCG6UnOEtpRflhIR/qQCS6g/6ey78nOZvBxjTcwhF4ZSXx28f9K0uJhYETUFTKyZehNnN4Jarzx0GrlqZFORdW9SwECTooAAAAAA=="});
+  });
+  for(var k in cart){ if(!productById(k)) delete cart[k]; }
+  visibleCount = PAGE_SIZE;
+  renderStorefront();
+}
 function loadStorefrontData(){
-  if(!sb) return Promise.resolve();
+  if(!sb){ if(!storefrontReady) activateFallbackCatalog(); return Promise.resolve(); }
+  if(!storefrontReady){
+    setTimeout(function(){ if(!storefrontReady) activateFallbackCatalog(); }, 10000);
+  }
   return Promise.all([
     sb.from("shop_settings").select("*").eq("id", 1).maybeSingle(),
     sb.from("categories").select("*").order("sort_order", {ascending:true}),
@@ -2490,21 +2604,28 @@ function loadStorefrontData(){
   ]).then(function(results){
     var settingsRes = results[0], catsRes = results[1], prodsRes = results[2];
     if(!settingsRes.error) applySettingsRow(settingsRes.data);
+    var catRows = (!catsRes.error && catsRes.data) ? catsRes.data : [];
     if(!prodsRes.error && prodsRes.data && prodsRes.data.length){
-      PRODUCTS = prodsRes.data.map(mapDbProduct);
-      usingDbProducts = true;
-      if(!catsRes.error && catsRes.data && catsRes.data.length){
-        CATEGORIES = [{key:"all", label:"All Products", img:"data:image/webp;base64,UklGRiADAABXRUJQVlA4IBQDAACwKwCdASqQAekAPp1OokylpCqlorlJAVATiWlu6B/IyeLZaogdAKZfzL+ZfzL+ZfzMI2a9anEKG854bty9uXq85ZpHqBOTzxzKgbYebE92qPXtlc/n3E12euWn0cG+GjoMAWeamdxjuPCHkzm9lhO/vzHUkn/X2YAZIKhHX5gSIDgGbWpyAYJ7MUnlW6mR2muyboOiE4pEJZ386pqBD3W8DY5e3L25ZHL25epB/ffqRt0p0v+r39zXA4HKDLhI75KRAS3JnWzDpvFBMI+fYTPNie45iJxQX+a5pmJVz3FOl+aIdhzQGRVzDHdhGq2g7mx3L+ZhGs64RjDtZ1jdfm5yWlrzgzaAAxtie7SM3V0rzV2LF4xrya014LO/ylMsbXCp36s/lvErg95NMQy53WrzMEXHdnDdkPkt12+RzPig0zQJ3cZSfaGYa+XjEBwGNt63AkqaiAvQ4pl/OmIZtDNoZtDNoZroAP78606nZWigsTaFv5wtsvhdKcDd3+CRJkc1bhIKS39UMIVMZ1APdgZGA+5HsJP4yh2mRAezz5TT3hTj1Th9awKj/neQIp2f1vfwIxZOECzljQhzLMX1OJWQrTWVOAAbhgmJ4/rZ/3ooSY+oKKi+Sd3wA9RpWlSpSjrH8r4NGwytGJEfjtncp8OBvB1UrtdE0FGOVDWjOJsYNFuGyUTsWxHs16mKfZhgl9gY5d5SlW18Z5d/7YzXON0wpSri9Z0rwPNxniClX+ZWKfe5Jy0OK5SXjYhq3WgRpEDFw8CsSesm7I7HkmbOqlMwuEUGupJ1CsWHj7LCizKlNCWipYxmxA8nsJKglZ/rVDFqva04Ma9mlvOP8tPNly1uHZkCVP7Rpngbm12QSdPALne1w9ywklpr6UPmcT23qhG+UMYxa3YFSjAevwujBFPCsXje4b0q9w0Y81g8dbzHKTAp+7x+IvE/q/HCG6UnOEtpRflhIR/qQCS6g/6ey78nOZvBxjTcwhF4ZSXx28f9K0uJhYETUFTKyZehNnN4Jarzx0GrlqZFORdW9SwECTooAAAAAA=="}].concat(
-          catsRes.data.map(function(c){
-            return {key:c.slug, label:c.name, img:c.image_url || CATEGORY_IMAGES[c.slug] || "data:image/webp;base64,UklGRiADAABXRUJQVlA4IBQDAACwKwCdASqQAekAPp1OokylpCqlorlJAVATiWlu6B/IyeLZaogdAKZfzL+ZfzL+ZfzMI2a9anEKG854bty9uXq85ZpHqBOTzxzKgbYebE92qPXtlc/n3E12euWn0cG+GjoMAWeamdxjuPCHkzm9lhO/vzHUkn/X2YAZIKhHX5gSIDgGbWpyAYJ7MUnlW6mR2muyboOiE4pEJZ386pqBD3W8DY5e3L25ZHL25epB/ffqRt0p0v+r39zXA4HKDLhI75KRAS3JnWzDpvFBMI+fYTPNie45iJxQX+a5pmJVz3FOl+aIdhzQGRVzDHdhGq2g7mx3L+ZhGs64RjDtZ1jdfm5yWlrzgzaAAxtie7SM3V0rzV2LF4xrya014LO/ylMsbXCp36s/lvErg95NMQy53WrzMEXHdnDdkPkt12+RzPig0zQJ3cZSfaGYa+XjEBwGNt63AkqaiAvQ4pl/OmIZtDNoZtDNoZroAP78606nZWigsTaFv5wtsvhdKcDd3+CRJkc1bhIKS39UMIVMZ1APdgZGA+5HsJP4yh2mRAezz5TT3hTj1Th9awKj/neQIp2f1vfwIxZOECzljQhzLMX1OJWQrTWVOAAbhgmJ4/rZ/3ooSY+oKKi+Sd3wA9RpWlSpSjrH8r4NGwytGJEfjtncp8OBvB1UrtdE0FGOVDWjOJsYNFuGyUTsWxHs16mKfZhgl9gY5d5SlW18Z5d/7YzXON0wpSri9Z0rwPNxniClX+ZWKfe5Jy0OK5SXjYhq3WgRpEDFw8CsSesm7I7HkmbOqlMwuEUGupJ1CsWHj7LCizKlNCWipYxmxA8nsJKglZ/rVDFqva04Ma9mlvOP8tPNly1uHZkCVP7Rpngbm12QSdPALne1w9ywklpr6UPmcT23qhG+UMYxa3YFSjAevwujBFPCsXje4b0q9w0Y81g8dbzHKTAp+7x+IvE/q/HCG6UnOEtpRflhIR/qQCS6g/6ey78nOZvBxjTcwhF4ZSXx28f9K0uJhYETUFTKyZehNnN4Jarzx0GrlqZFORdW9SwECTooAAAAAA=="};
-          })
-        );
-      }
-      /* Drop cart items that no longer exist in the live catalog. */
-      for(var k in cart){ if(!productById(k)) delete cart[k]; }
+      activateDbCatalog(prodsRes.data, catRows);
+      return null;
     }
-    renderStorefront();
-  }).catch(function(){ /* keep the starter catalog on screen */ });
+    if(!prodsRes.error){
+      /* Database answered and it is empty: starter catalog only now. */
+      activateFallbackCatalog();
+      return null;
+    }
+    /* Join query failed: retry plain, mapping categories by id. */
+    return sb.from("products").select("*").order("created_at", {ascending:false})
+      .then(function(retry){
+        if(!retry.error && retry.data && retry.data.length){
+          activateDbCatalog(retry.data, catRows);
+        } else {
+          activateFallbackCatalog();
+        }
+      });
+  }).catch(function(){
+    if(!usingDbProducts) activateFallbackCatalog();
+  });
 }
 
 /* ===== Admin panel ===== */
@@ -3056,7 +3177,7 @@ function initAdmin(){
     function fail(msg){ error.textContent = msg; error.style.display = "block"; }
     if(!name) return fail("Please enter the shop name.");
     if(whats.length < 11) return fail("Please enter a valid WhatsApp number, e.g. 0337-8731813.");
-    if(free < 1) return fail("Please enter the free-delivery amount, e.g. 3000.");
+    /* free = 0 means free delivery on every order */
     if(returnDays < 1 || returnDays > 30) return fail("Return days should be between 1 and 30.");
     error.style.display = "none";
     var btn = byId("sfSubmit");
@@ -3081,11 +3202,11 @@ function initAdmin(){
   });
 }
 
-/* Fallback catalog (first 12 products + flash deals) renders right away,
-   even while Supabase is still loading or if it fails entirely. When the
-   database answers with real products, the grid swaps to those; with an
-   empty database the fallback catalog simply stays on screen. */
-renderStorefront();
+/* Skeletons stay on screen until Supabase answers. If the database has
+   products, only those are shown (deals, grid, search, categories,
+   hero, counts). The fallback catalog appears only if the database is
+   empty or cannot be loaded. */
+applySettings();
 initAdmin();
 loadSupabaseLibrary();
 </script>
