@@ -291,6 +291,8 @@ button:disabled{opacity:.55;cursor:not-allowed}
 .order-total{margin-left:auto;font-weight:800;color:var(--orange-dark);font-size:17px}
 @media (max-width:900px){.admin-layout{grid-template-columns:1fr}.admin-stats{grid-template-columns:repeat(2,1fr)}}
 @media (max-width:520px){.admin-form-grid{grid-template-columns:1fr}.admin-tab{flex:1 1 30%;padding:10px 6px;font-size:13px}.order-total{margin-left:0}.admin-login{margin:18px auto}}
+/* Category bar sticks under the 68px desktop header; on mobile it scrolls away (see below) */
+.catnav{position:sticky;top:68px;z-index:29}
 @media (max-width:1020px){
   .grid{grid-template-columns:repeat(4,1fr)}
   .grid.deals{grid-template-columns:repeat(4,1fr)}
@@ -300,29 +302,75 @@ button:disabled{opacity:.55;cursor:not-allowed}
   .foot-grid{grid-template-columns:1fr 1fr}
 }
 @media (max-width:760px){
-  .head{flex-wrap:wrap;gap:10px}
-  .search{order:3;flex:1 1 100%;min-width:0}
-  .cart-btn{margin-left:auto;padding:0 14px}
+  .wrap{padding:0 12px}
+  .topstrip{font-size:11.5px;padding:7px 8px;line-height:1.45}
+  /* Header: logo + cart on one row, full-width search below. Only this
+     compact bar stays sticky; the category bar scrolls away. */
+  .head{flex-wrap:wrap;gap:9px;padding-top:10px;padding-bottom:10px}
+  .logo{flex:1 1 auto;gap:8px}
   .logo h1{font-size:18px}
-  .logo-mark{width:40px;height:40px}
-  .catnav .wrap{flex-wrap:wrap}
-  .catnav button{font-size:12.5px;padding:6px 10px}
-  .hero-grid{grid-template-columns:1fr;padding:26px 20px 22px}
-  .hero-imgs img{height:104px}
+  .logo small{display:block;font-size:10.5px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+  .logo-mark{width:40px;height:40px;border-radius:12px}
+  .cart-btn{margin-left:auto;padding:0 13px;min-height:42px;flex:none}
+  .search{order:3;flex:1 1 100%;min-width:0;padding-left:13px}
+  .search .go{padding:0 15px;min-height:38px}
+  .catnav{position:static}
+  .catnav .wrap{display:grid;grid-template-columns:repeat(3,1fr);gap:7px;padding-top:9px;padding-bottom:9px}
+  .catnav button{display:flex;align-items:center;justify-content:center;text-align:center;background:var(--violet-soft);border-radius:12px;font-size:12px;line-height:1.25;padding:7px 5px;min-height:42px}
+  .catnav button.active{background:var(--violet);color:#fff}
+  /* Hero: single column, buttons share the row */
+  .hero{margin-top:12px;border-radius:20px}
+  .hero-grid{grid-template-columns:1fr;gap:16px;padding:22px 18px 18px}
+  .hero h2{font-size:28px}
+  .hero p{font-size:15px;margin-bottom:16px}
+  .hero-actions .btn{flex:1 1 140px;padding:12px 6px;font-size:13.5px;white-space:nowrap}
+  .hero-imgs{gap:10px}
+  .hero-imgs img{height:96px}
   .hero-imgs figure:nth-child(2){transform:none}
+  /* Trust cards: 2 columns, icon above text */
+  .trustbar{grid-template-columns:repeat(2,1fr);gap:10px;margin-top:12px}
+  .trustbar div{flex-direction:column;gap:8px;padding:13px 12px}
+  .trustbar .ic{width:36px;height:36px;font-size:17px}
+  .trustbar b{font-size:13.5px}
+  .trustbar span{font-size:12px}
+  section{padding:24px 0 2px}
+  /* Categories: 3 columns */
+  .tiles{grid-template-columns:repeat(3,1fr);gap:9px}
+  .tile{min-width:0;padding:11px 4px 10px}
+  .tile img{width:48px;height:48px}
+  .tile b{font-size:11.5px}
+  /* Products: 2 columns */
   .grid,.grid.deals{grid-template-columns:repeat(2,1fr);gap:10px}
-  .tiles{grid-template-columns:repeat(3,1fr)}
+  .product{min-width:0}
+  .product .body{padding:9px}
+  .product h4{font-size:13px;min-height:34px}
+  .price{font-size:15.5px}
+  .add,.order-now{font-size:11.5px;padding:8px 1px;min-height:41px}
+  .deals-band{padding:16px 11px;border-radius:18px}
+  /* Filter chips: 3-column grid, sort full width below */
+  .chips{display:grid;grid-template-columns:repeat(3,1fr);gap:7px;flex:1 1 100%}
+  .chip{display:flex;align-items:center;justify-content:center;text-align:center;font-size:12.5px;line-height:1.25;padding:8px 5px;min-height:42px;border-radius:14px}
+  .sortbox{flex:1 1 100%;justify-content:space-between}
+  .sortbox select{min-height:42px}
   .cards3,.split,.contact-grid{grid-template-columns:1fr}
+  .cards4{grid-template-columns:repeat(2,1fr);gap:11px}
+  .card{padding:17px 15px}
+  .panel{padding:19px 16px}
+  .modal{padding:10px}
   .modal-grid{grid-template-columns:1fr}
-  .modal-grid .mimg img{min-height:0;height:270px}
-  .deals-band{padding:16px 12px}
-  .wa-float{padding:12px 15px}
+  .modal-grid .mimg img{min-height:0;height:260px}
+  .modal-info{padding:20px 17px}
+  .mactions .btn{padding:12px 6px;font-size:13.5px}
+  .foot-grid{grid-template-columns:1fr 1fr;gap:20px 16px}
+  .foot-grid>div:first-child{grid-column:1/-1}
+  footer{padding-bottom:calc(92px + max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px)))}
+  .wa-float{right:12px;padding:11px 15px;font-size:13.5px}
 }
-@media (max-width:460px){
-  .trustbar{grid-template-columns:1fr}
-  .cards4{grid-template-columns:1fr}
-  .foot-grid{grid-template-columns:1fr}
-  .mactions{grid-template-columns:1fr}
+@media (max-width:380px){
+  .logo small{display:none}
+  .hero h2{font-size:26px}
+  .catnav button,.chip{font-size:11.5px}
+  .trustbar b{font-size:13px}
 }
 @media (prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}.skel{animation:none}}
 </style>
@@ -344,8 +392,8 @@ button:disabled{opacity:.55;cursor:not-allowed}
     </label>
     <button class="cart-btn" id="openCart" type="button">🛒 Cart <span class="cart-count" id="cartCount">0</span></button>
   </div>
-  <nav class="catnav" aria-label="Categories"><div class="wrap" id="catNav"></div></nav>
 </header>
+<nav class="catnav" aria-label="Categories"><div class="wrap" id="catNav"></div></nav>
 
 <main class="wrap" id="top">
 
