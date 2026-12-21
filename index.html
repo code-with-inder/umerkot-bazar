@@ -366,11 +366,74 @@ button:disabled{opacity:.55;cursor:not-allowed}
   footer{padding-bottom:calc(92px + max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px)))}
   .wa-float{right:12px;padding:11px 15px;font-size:13.5px}
 }
+/* Mobile minimal (<=760px): compact header + search, one scrolling
+   category row, small hero banner, clean 2-column product cards and a
+   short footer. Long info sections stay on laptop only. */
+@media (max-width:760px){
+  .topstrip{display:none}
+  .head{gap:8px;padding-top:8px;padding-bottom:8px}
+  .logo-mark{width:36px;height:36px;border-radius:11px}
+  .logo h1{font-size:17px}
+  .logo small{display:none}
+  .cart-btn{padding:0 12px;min-height:38px;font-size:13.5px}
+  .search{padding-left:12px}
+  .search input{min-height:40px;font-size:14px}
+  .search .go{min-height:34px;padding:0 13px;font-size:13.5px}
+  /* Category chips: single row, swipe sideways inside the bar only */
+  .catnav .wrap{display:flex;flex-wrap:nowrap;overflow-x:auto;gap:6px;padding-top:8px;padding-bottom:8px;scrollbar-width:none;-webkit-overflow-scrolling:touch}
+  .catnav .wrap::-webkit-scrollbar{display:none}
+  .catnav button{flex:none;white-space:nowrap;min-height:36px;padding:6px 13px;border-radius:999px;font-size:12.5px}
+  /* Small hero banner: headline + one button, no product cards */
+  .hero{margin-top:10px;border-radius:16px;box-shadow:none}
+  .hero-grid{padding:16px;gap:0}
+  .hero-pill,.hero p,.hero-imgs{display:none}
+  .hero h2{font-size:22px;margin:0 0 12px}
+  .hero-actions .btn{flex:none;min-height:42px;padding:10px 18px;font-size:13.5px}
+  .hero-actions .btn-white{display:none}
+  /* Long / duplicate sections are laptop-only */
+  .trustbar,#categories,#why,#how,#delivery,#about,#contact{display:none}
+  section{padding:18px 0 2px}
+  .sec-head{margin-bottom:10px}
+  .sec-head h3{font-size:20px}
+  .sec-head p{display:none}
+  .deals-band{padding:12px 10px;border-radius:16px}
+  /* Filter chips: single scrolling row, compact sort below */
+  .toolbar{gap:8px;margin-bottom:10px}
+  .chips{display:flex;flex-wrap:nowrap;overflow-x:auto;gap:6px;flex:1 1 100%;padding-bottom:2px;scrollbar-width:none;-webkit-overflow-scrolling:touch}
+  .chips::-webkit-scrollbar{display:none}
+  .chip{flex:none;white-space:nowrap;min-height:36px;padding:6px 13px;border-radius:999px;font-size:12.5px}
+  .sortbox{flex:1 1 100%;justify-content:flex-end;font-size:12.5px}
+  .sortbox select{min-height:36px;padding:6px 10px;font-size:12.5px}
+  .count-line{display:none}
+  /* Clean product cards: photo, name, price, one button */
+  .grid,.grid.deals{gap:9px}
+  .product{border-radius:13px;box-shadow:none}
+  .product:hover{transform:none;box-shadow:none}
+  .product .off,.product .sold-badge,.product .stars,.product .delivery{display:none}
+  .product .body{padding:8px;gap:2px}
+  .product h4{font-size:12.5px;min-height:32px}
+  .price{font-size:14.5px}
+  .old{font-size:11.5px}
+  .product .actions{grid-template-columns:1fr;padding-top:6px}
+  .product .add{display:none}
+  .order-now{min-height:38px;font-size:12.5px}
+  .loadmore{min-height:42px;padding:10px 20px;font-size:14px}
+  .faq details{padding:2px 14px}
+  .faq summary{font-size:14px;padding:8px 0}
+  /* Minimal footer: brand, contact, copyright + admin */
+  footer{margin-top:26px;padding-top:22px}
+  .foot-grid{grid-template-columns:1fr;gap:12px}
+  .foot-grid>div:nth-child(2),.foot-grid>div:nth-child(3){display:none}
+  .foot-grid>div:first-child p{display:none}
+  footer .brand{font-size:17px}
+  footer h5{margin-bottom:7px;font-size:14px}
+  .foot-bottom{margin-top:14px;padding-top:12px;font-size:12px}
+  .wa-float{padding:10px 13px;font-size:13px}
+}
 @media (max-width:380px){
   .logo small{display:none}
-  .hero h2{font-size:26px}
-  .catnav button,.chip{font-size:11.5px}
-  .trustbar b{font-size:13px}
+  .hero h2{font-size:20px}
+  .catnav button,.chip{font-size:12px}
 }
 @media (prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}.skel{animation:none}}
 </style>
